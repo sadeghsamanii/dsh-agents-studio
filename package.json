@@ -1,0 +1,54 @@
+{
+  "name": "dsh-agents-studio",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Create and manage custom DSH agents — instructions, model, temperature, tools, skills and MCP — with an agent picker in the composer.",
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": {
+      "default": "./lib/index.js"
+    },
+    "./client": {
+      "default": "./lib/client.js"
+    },
+    "./policy": {
+      "default": "./lib/policy.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "dsh": {
+    "client": {
+      "platform": "web",
+      "inject": []
+    }
+  },
+  "files": [
+    "lib",
+    "src",
+    "README.md",
+    "README.fa.md",
+    "build.mjs"
+  ],
+  "engines": {
+    "dsh": ">=0.2.0 <0.3.0",
+    "node": ">=18"
+  },
+  "license": "MIT",
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "agents",
+    "agent-studio",
+    "presets"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/<your-account>/dsh-plugins.git"
+  },
+  "homepage": "https://github.com/<your-account>/dsh-plugins#dsh-agents-studio",
+  "bugs": {
+    "url": "https://github.com/<your-account>/dsh-plugins/issues"
+  },
+  "author": "dsh-plugins contributors"
+}
